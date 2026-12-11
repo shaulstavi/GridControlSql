@@ -1,0 +1,5 @@
+; Copy this file to GridControlSql.ini (next to GridControlSql.exe)
+; and set Server to your SQL Server instance name.
+[Database]
+Server=.\SQLEXPRESS
+Name=GridDB
