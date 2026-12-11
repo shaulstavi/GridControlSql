@@ -1,8 +1,7 @@
 # Win32 Data Grid (C++)
 
 A data grid written from scratch in C++ with the plain Win32 API — no MFC,
-no grid control. The grid is painted directly in the window, like the
-Microsoft Access datasheet, and stays fast with large tables.
+no grid control. The grid is painted directly in the window, and stays fast with large tables.
 
 ## Features
 
